@@ -1,48 +1,30 @@
-#### Welcome to the @foblex/flow
+### Welcome to the @foblex/flow
 
 `@foblex/flow` is an Angular library designed to simplify the creation and manipulation of dynamic flow. Provides components for flows, nodes, and connections, automating node manipulation and inter-node connections.
 
-##### Features
+### Features
 
-1. Node and connection components.
-2. Connection and node events.
-3. Reassigning nodes and connections.
-4. Customizable node and connection templates.
+1. Node and Connection creation and manipulation.
+2. Connection and Node events.
+3. Reassigning Nodes and Connections.
+4. Customizable Node and Connection templates.
 5. Drag-and-drop support.
 6. Zoom and pan support.
 
-##### Installation
+### Getting Started and Documentation
 
-To add `@foblex/flow` to your project, run the following command:
+Visit the [Foblex Flow Documentation](www.foblex.com/flow/documentation) to learn how to install and use the library in your Angular project.
 
-```bash
-npm install @foblex/flow 
-```
-##### Usage
+### Support and Community
 
-Example:
-```html
-<f-flow>
-    <f-canvas>
-        <f-connection fOutputId="1" fInputId="2"></f-connection>
-        <div fNode [fNodePosition]="{ x:100, y:100 }">
-            Node content
-            <div fNodeOutput fOutputId="1">Connector</div>
-        </div>
-        <div fNode [fNodePosition]="{ x:300, y:100 }">
-            Node content
-            <div fNodeInput fInputId="2">Connector</div>
-        </div>
-    </f-canvas>
-</f-flow>
-```
+For questions, feedback, and support, visit the [Foblex Portal](www.foblex.com/flow/home) to connect with the community and the development team. 
+You can also report [issues](https://github.com/Foblex/flow/issues) and request [features](https://github.com/Foblex/flow/discussions) on the [GitHub repository](https://github.com/Foblex/flow).
 
-## License and Access to Source Code
+### License and Access to Source Code
 
 This library is available for use under the MIT License, allowing free use, modification, and distribution of the minified version of the library in your projects.
 
 If you are interested in accessing the full source code of the library for purposes of study, modification, or deeper integration with your projects, we offer separate licenses for the source code. Purchasing such a license will grant you the right to use, modify, and distribute the source code according to the terms set forth in the licensing agreement.
 
 For more information and to purchase a source code license, please contact us at [Foblex](www.foblex.com/flow/home).
-
 
