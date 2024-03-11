@@ -31,7 +31,7 @@ Add the Foblex Flow component to your HTML template:
     </f-canvas> 
 </f-flow>
 ````
-* [f-flow](#FFlowComponent) component acts as the primary container, managing the layout and interactions of all child visualization components within the flow.
+* [f-flow](/FFlowComponent) component acts as the primary container, managing the layout and interactions of all child visualization components within the flow.
 
 * [f-canvas](https://github.com/Foblex/flow/wiki/FCanvasComponent) component within [f-flow](https://github.com/Foblex/flow/wiki/FFlowComponent) provides the foundation for placing other components such as nodes and connections.
 
