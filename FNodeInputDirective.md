@@ -2,14 +2,14 @@
 
 ##### Description
 
-The **FNodeInputDirective** is a directive designed to mark an element as an input within a node [fNode]. It manages input-specific behaviours, such as allowing multiple connections, handling disabled state, and determining connectability.
+The **FNodeInputDirective** is a directive designed to mark an element as an input within a node ([fNode](/foblex/flow/wiki/FNodeDirective)). It manages input-specific behaviours, such as allowing multiple connections, handling disabled state, and determining connectability.
 
 ##### Inputs
 
 * `fInputId: string;` The unique identifier for the directive instance. Automatically generated. Default: f-input-${uniqueId++}
 * `fInputDisabled: boolean;` Indicates whether the input is disabled. A disabled input may have a different visual representation and interaction behavior. Default: false
 * `fInputMultiple: boolean;` Determines whether the input allows multiple connections. Default: true
-*  `fInputConnectableSide: EFConnectableSide;` **MISSING**. Default: EFConnectableSide.AUTO
+* `fInputConnectableSide: EFConnectableSide;` **MISSING**. Default: EFConnectableSide.AUTO
 
 ##### Properties
 
