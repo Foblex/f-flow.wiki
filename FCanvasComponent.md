@@ -2,7 +2,7 @@
 
 ##### Description
 
-The **FCanvasComponent** is an Angular component that serves as a container for nodes [fNode](https://github.com/Foblex/flow/wiki/FNodeDirective) Directive and connections [f-connection](https://github.com/Foblex/flow/wiki/FConnectionComponent). It provides a canvas where these elements can be positioned and manipulated, offering features like dynamic positioning, scaling, and rendering optimizations.
+The **FCanvasComponent** is an Angular component that serves as a container for nodes [fNode](/foblex/flow/wiki/FNodeDirective) and connections [f-connection](/foblex/flow/wiki/FConnectionComponent). It provides a canvas where these elements can be positioned and manipulated, offering features like dynamic positioning, scaling, and rendering optimizations.
 
 ##### Inputs
 
