@@ -31,25 +31,25 @@ Add the Foblex Flow component to your HTML template:
     </f-canvas> 
 </f-flow>
 ````
-* [f-flow](/FFlowComponent) component acts as the primary container, managing the layout and interactions of all child visualization components within the flow.
+* [f-flow](/foblex/flow/wiki/FFlowComponent) component acts as the primary container, managing the layout and interactions of all child visualization components within the flow.
 
-* [f-canvas](https://github.com/Foblex/flow/wiki/FCanvasComponent) component within [f-flow](https://github.com/Foblex/flow/wiki/FFlowComponent) provides the foundation for placing other components such as nodes and connections.
+* [f-canvas](/foblex/flow/wiki/FCanvasComponent) component within [f-flow](/foblex/flow/wiki/FFlowComponent) provides the foundation for placing other components such as nodes and connections.
 
-* [f-connection]() component creates a visual link between nodes. In this case, it connects a node with [fOutputId]()="1" to a node with [fInputId]()="2".
+* [f-connection](/foblex/flow/wiki/FConnectionComponent) component creates a visual link between nodes. In this case, it connects a node with [fOutputId](/foblex/flow/wiki/FNodeOutputDirective)="1" to a node with [fInputId](/foblex/flow/wiki/FNodeInputDirective)="2".
 
-* [fNode]() represents a node in the flow and can be configured using properties like [fNodePosition]() to define its position.
+* [fNode](/foblex/flow/wiki/FNodeDirective) represents a node in the flow and can be configured using properties like [fNodePosition](/foblex/flow/wiki/FNodeDirective) to define its position.
 
-* The [fNodeOutput]() and [fNodeInput]() directives inside the nodes define connection points (outputs and inputs respectively) for establishing connections.
+* The [fNodeOutput](/foblex/flow/wiki/FNodeOutputDirective) and [fNodeInput](/foblex/flow/wiki/FNodeInputDirective) directives inside the nodes define connection points (outputs and inputs respectively) for establishing connections.
 
 ##### Features and Plugins
 Foblex Flow offers unique functions and plugins for enhanced capabilities:
-1. [f-mini-map](): A plugin that provides an overview of the entire graph, facilitating easy navigation and a comprehensive view of diagrams.
+1. [f-mini-map](/foblex/flow/wiki/FMiniMapComponent): A plugin that provides an overview of the entire graph, facilitating easy navigation and a comprehensive view of diagrams.
 
-2. [f-line-alignment](): This plugin allows for aligning elements to a grid, ensuring precise and orderly placement of components.
+2. [f-line-alignment](/foblex/flow/wiki/FLineAlignmentComponent): This plugin allows for aligning elements to a grid, ensuring precise and orderly placement of components.
 
-3. [f-selection-area](): A plugin for selecting and managing multiple elements on the graph, simplifying the scaling and control of large diagrams.
+3. [f-selection-area](/foblex/flow/wiki/FSelectionAreaComponent): A plugin for selecting and managing multiple elements on the graph, simplifying the scaling and control of large diagrams.
 
-4. [f-background](): A plugin for adding a background image to the graph, allowing for the creation of diagrams with a custom look and feel.
+4. [f-background](/foblex/flow/wiki/FBackgroundComponent): A plugin for adding a background image to the graph, allowing for the creation of diagrams with a custom look and feel.
 
 ##### Conclusion
 Foblex Flow is a powerful tool for creating complex graphical interfaces in Angular. For more information on the capabilities and components of the library, refer to the Foblex Flow documentation.
