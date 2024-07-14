@@ -26,5 +26,3 @@ Example:
 </f-flow>
 ```
 
-<iframe src="https://foblex.com" width="800" height="600"></iframe>
-
