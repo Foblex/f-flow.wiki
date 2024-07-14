@@ -13,7 +13,7 @@ This command will add Foblex Flow to your package.json and offer to create a def
 
 ### Using Components
 
-Add the [f-flow](f-flow) component to your HTML template:
+Add the [f-flow] component to your HTML template:
 
 Example:
 ```html
