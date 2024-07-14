@@ -57,7 +57,7 @@ You can also report [issues](https://github.com/Foblex/flow/issues) and request 
 
 ### License
 
-This library is available for use under the [MIT License](./LICENSE).
+This library is available for use under the [MIT License](https://github.com/Foblex/f-flow/blob/main/LICENSE).
 
 For more information please contact our [support](mailto:support@foblex.com).
 
