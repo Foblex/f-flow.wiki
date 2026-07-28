@@ -1,63 +1,69 @@
+# Foblex Flow
 
-<p align="center">
-  <img height="300px" style="margin: auto" src="https://github.com/user-attachments/assets/0fd21960-ac6c-4f9b-8e9f-214bb08b6236"/>
-</p>
+[`@foblex/flow`](https://www.npmjs.com/package/@foblex/flow) is an Angular-native node editor library for production workflow builders, AI pipelines, and interactive diagram editors. It is MIT licensed and built for Angular rather than wrapping a React editor.
 
-<p align="center">
-	<img style="margin: auto" src="https://img.shields.io/npm/v/@foblex/flow.svg?logo=npm&logoColor=fff&label=Release&color=limegreen"/>
-	<img style="margin: auto" src="https://github.com/foblex/f-flow/actions/workflows/tests-ci.yml/badge.svg"/>
-</p>
+The documentation portal at [flow.foblex.com](https://flow.foblex.com/) is the canonical source for current APIs and examples.
 
-## Welcome to the @foblex/flow
+## Start here
 
-`@foblex/flow` is an [Angular](https://angular.dev/) library designed to simplify the creation and manipulation of dynamic flow. Provides components for flows, nodes, and connections, automating node manipulation and inter-node connections.
+- [Get started](https://flow.foblex.com/docs/get-started)
+- [Documentation](https://flow.foblex.com/docs/intro)
+- [Examples](https://flow.foblex.com/examples/overview)
+- [Angular version compatibility](https://flow.foblex.com/docs/angular-version-compatibility)
+- [Managed Flow State](https://flow.foblex.com/docs/managed-flow-state)
+- [React Flow vs Foblex Flow for Angular teams](https://flow.foblex.com/docs/react-flow-vs-foblex-flow-for-angular-teams)
+- [Changelog](https://github.com/Foblex/f-flow/blob/main/CHANGELOG.md)
 
-### Features
+## Install
 
-1. Node and Connection creation and manipulation.
-2. Connection and Node events.
-3. Reassigning Nodes and Connections.
-4. Customizable Node and Connection templates.
-5. Drag-and-drop support.
-6. Zoom and pan support.
-
-### Getting Started and Documentation
-
-Visit the [Foblex Flow Documentation](https://www.foblex.com/flow/documentation/get-started) to learn how to install and use the library in your Angular project.
-
-### Installation
-
-To add `@foblex/flow` to your project, run the following command:
+For a new Angular application:
 
 ```bash
-npm install @foblex/flow
+ng add @foblex/flow
 ```
 
-### Usage
+For an Nx workspace:
 
-Example:
-```typescript
+```bash
+nx g @foblex/flow:add
+```
+
+The schematic installs the required companion packages and wires the shipped default theme. See the [installation guide](https://flow.foblex.com/docs/get-started) for manual setup and version compatibility.
+
+## Minimal editor
+
+```html
 <f-flow fDraggable>
   <f-canvas>
-    <f-connection fOutputId="output1" fInputId="input1"></f-connection>
-      <div fNode fDragHandle [fNodePosition]="{ x: 24, y: 24 }" fNodeOutput fOutputId="output1" fOutputConnectableSide="right"> Drag me </div>
-      <div fNode fDragHandle [fNodePosition]="{ x: 244, y: 24 }" fNodeInput fInputId="input1" fInputConnectableSide="left"> Drag me </div>
+    <f-connection fSourceId="a-out" fTargetId="b-in"></f-connection>
+
+    <div fNode fDragHandle [fNodePosition]="{ x: 24, y: 24 }">
+      Drag me
+      <div fConnector fConnectorType="source" fConnectorId="a-out"></div>
+    </div>
+
+    <div fNode fDragHandle [fNodePosition]="{ x: 244, y: 24 }">
+      Drag me too
+      <div fConnector fConnectorType="target" fConnectorId="b-in"></div>
+    </div>
   </f-canvas>
 </f-flow>
 ```
 
-### Examples
+Connections reference `fConnectorId` values through `fSourceId` and `fTargetId`. Use the unified `fConnector` directive for new code.
 
-[Call Center](https://github.com/Foblex/f-flow-example)
+## State ownership
 
-### Support and Community
+Classic mode keeps graph records in your application and emits interaction events. Optional Managed Flow State adds typed records, snapshots, batching, undo, and redo through `provideFFlow(withFlowState())`. In both modes your application owns validation, permissions, persistence, and business meaning.
 
-For questions, feedback, and support, visit the [Foblex Portal](https://www.foblex.com/flow/home) to connect with the community and the development team.
-You can also report [issues](https://github.com/Foblex/flow/issues) and request [features](https://github.com/Foblex/flow/discussions) on the [GitHub repository](https://github.com/Foblex/flow).
+## AI and LLM resources
 
-### License
+- [`llms.txt`](https://flow.foblex.com/llms.txt) — documentation index for agents
+- [`llms-full.txt`](https://flow.foblex.com/llms-full.txt) — complete LLM-readable reference
+- [`AI.md`](https://github.com/Foblex/f-flow/blob/main/libs/f-flow/AI.md) — verified code-generation rules for `@foblex/flow`
 
-This library is available for use under the [MIT License](https://github.com/Foblex/f-flow/blob/main/LICENSE).
+## Support
 
-For more information please contact our [support](mailto:support@foblex.com).
-
+- [GitHub Discussions](https://github.com/Foblex/f-flow/discussions)
+- [Issue tracker](https://github.com/Foblex/f-flow/issues)
+- [MIT License](https://github.com/Foblex/f-flow/blob/main/LICENSE)
